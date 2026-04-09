@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #FFFFE0; /* Jaune très claire */
+}
+
+header {
+    background-color: #8B4513; /* Marron */
+    color: #FFFF99; /* Jaune claire */
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: #FFFACD; /* Jaune claire pour les sections */
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #8B4513; /* Marron */
+    border-bottom: 2px solid #8B4513; /* Marron */
+    padding-bottom: 0.5rem;
+}
+
+section h3 {
+    color: #D2691E; /* Marron plus clair */
+    margin-top: 1.5rem;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+}
+
+pre {
+    background-color: #2F2F2F;
+    color: #F8F8F2;
+    padding: 1rem;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+code {
+    font-family: 'Courier New', monospace;
+    background-color: #2F2F2F;
+    color: #F8F8F2;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #654321; /* Marron foncé */
+    color: #FFFF99; /* Jaune claire */
+    margin-top: 2rem;
+}
